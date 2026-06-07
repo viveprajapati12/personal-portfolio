@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vivek Prajapati | SDE Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Sora:wght@300;400;600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="bracket">[</span>VP<span class="bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#certifications">certs</a></li>
+      <li><a href="#contact" class="nav-cta">hire me</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" onclick="closeMobile()">about</a></li>
+      <li><a href="#skills" onclick="closeMobile()">skills</a></li>
+      <li><a href="#projects" onclick="closeMobile()">projects</a></li>
+      <li><a href="#certifications" onclick="closeMobile()">certs</a></li>
+      <li><a href="#contact" onclick="closeMobile()">hire me</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+
+    <div class="hero-content">
+      <div class="terminal-tag" id="typingTag"></div>
+      <h1 class="hero-name">
+        <span class="line1">Vivek</span>
+        <span class="line2">Prajapati</span>
+      </h1>
+      <p class="hero-role">
+        <span class="role-prefix">&gt; </span>
+        <span id="roleCycle">Software Developer</span>
+        <span class="blink-cursor">|</span>
+      </p>
+      <p class="hero-tagline">
+        Building scalable systems · Java · DSA · Web
+      </p>
+      <div class="hero-cta-row">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="mailto:prajapativivek8874@gmail.com" class="btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">250+</span>
+          <span class="stat-label">DSA Problems</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">2</span>
+          <span class="stat-label">CRM Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">7.4</span>
+          <span class="stat-label">CGPA (B.Tech)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-code-card">
+      <div class="code-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="code-title">Vivek.java</span>
+      </div>
+      <pre class="code-content"><code><span class="kw">public class</span> <span class="cls">Vivek</span> {
+
+  <span class="kw">String</span> role = <span class="str">"SDE Intern"</span>;
+  <span class="kw">String</span> college = <span class="str">"ABES EC"</span>;
+  <span class="kw">int</span> leetcode = <span class="num">250</span>;
+
+  <span class="kw">String[]</span> stack = {
+    <span class="str">"Java"</span>, <span class="str">"JavaScript"</span>,
+    <span class="str">"HTML/CSS"</span>, <span class="str">"DSA"</span>
+  };
+
+  <span class="kw">boolean</span> isHireable() {
+    <span class="kw">return true</span>; <span class="cm">// always</span>
+  }
+}</code></pre>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-label">01 / about</div>
+      <h2 class="section-title">Who Am I?</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            B.Tech student at <strong>ABES Engineering College (AKTU)</strong>, 
+            specializing in Electronics & Communication Engineering with a passion 
+            for software development.
+          </p>
+          <p>
+            I've built and deployed <strong>two full CRM projects</strong> from scratch — 
+            a Java console app leveraging OOP & Collections, and a live web app with 
+            vanilla JavaScript deployed on GitHub Pages. Zero dependencies. Pure craft.
+          </p>
+          <p>
+            Actively seeking <strong>SDE internship</strong> opportunities to contribute 
+            to real-world software development and level up my engineering skills.
+          </p>
+          <div class="about-links">
+            <a href="https://linkedin.com" class="social-pill" target="_blank">LinkedIn</a>
+            <a href="https://github.com" class="social-pill" target="_blank">GitHub</a>
+            <a href="https://leetcode.com" class="social-pill" target="_blank">LeetCode</a>
+          </div>
+        </div>
+        <div class="about-edu">
+          <div class="edu-card">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-info">
+              <h4>ABES Engineering College (AKTU)</h4>
+              <p>B.Tech · Electronics & Communication</p>
+              <span class="edu-meta">Oct 2023 – Aug 2027 · CGPA: 7.4/10</span>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">📚</div>
+            <div class="edu-info">
+              <h4>Kisan Inter College</h4>
+              <p>Intermediate (Class XII) · PCM</p>
+              <span class="edu-meta">2020–2022 · 81.33%</span>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">🏫</div>
+            <div class="edu-info">
+              <h4>Sampat IC</h4>
+              <p>High School (Class X)</p>
+              <span class="edu-meta">2019–2020 · 77.5%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-label">02 / skills</div>
+      <h2 class="section-title">Technical Arsenal</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="skill-icon">⚡</span> Languages
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill primary">Java</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="skill-icon">🧠</span> Core Concepts
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill primary">Data Structures</span>
+            <span class="skill-pill primary">Algorithms</span>
+            <span class="skill-pill">OOP</span>
+            <span class="skill-pill">CRUD Operations</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="skill-icon">📦</span> Libraries / Frameworks
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Java Collections</span>
+            <span class="skill-pill">ArrayList</span>
+            <span class="skill-pill">HashMap</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">
+            <span class="skill-icon">🛠</span> Tools & Platforms
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill primary">Git</span>
+            <span class="skill-pill primary">GitHub</span>
+            <span class="skill-pill">GitHub Pages</span>
+            <span class="skill-pill">VS Code</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- DSA BAR -->
+      <div class="dsa-progress">
+        <div class="dsa-label">
+          <span>LeetCode Progress</span>
+          <span class="dsa-count">250+ Problems Solved</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" data-width="83"></div>
+        </div>
+        <div class="dsa-tags">
+          <span>Arrays</span><span>LinkedList</span><span>Trees</span>
+          <span>DP</span><span>Graphs</span><span>Sorting</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-label">03 / projects</div>
+      <h2 class="section-title">What I've Built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-badge">Featured</div>
+          <div class="project-tech-bar">
+            <span>Java</span><span>OOP</span><span>ArrayList</span><span>HashMap</span>
+          </div>
+          <h3>Java CRM System</h3>
+          <p>
+            A console-based Customer Relationship Manager built in Java from scratch. 
+            Supports add, search, delete, and stats operations across 3 files using 
+            the Single Responsibility Principle. HashMap for O(1) lookup, ArrayList 
+            for ordered listing. Encapsulation + Abstraction throughout.
+          </p>
+          <ul class="project-bullets">
+            <li>O(1) lookup via <code>HashMap</code></li>
+            <li>Ordered listing via <code>ArrayList</code></li>
+            <li>3-file architecture, SRP compliant</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com" class="btn-project" target="_blank">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-badge live">Live</div>
+          <div class="project-tech-bar">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span>
+          </div>
+          <h3>CRM Web App</h3>
+          <p>
+            Converted the Java CRM into a fully functional live web application using 
+            vanilla JavaScript — zero frameworks, zero dependencies. Deployed on 
+            GitHub Pages with real-time features.
+          </p>
+          <ul class="project-bullets">
+            <li>Real-time search with zero page reload</li>
+            <li>Plan-based filtering (Basic / Premium / Enterprise)</li>
+            <li>Dynamic stats dashboard</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://viveprajapati12.github.io/CRM-Web-App/" class="btn-project live-btn" target="_blank">
+              🌐 Live Demo
+            </a>
+            <a href="https://github.com" class="btn-project" target="_blank">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section section-dark" id="certifications">
+    <div class="container">
+      <div class="section-label">04 / certifications</div>
+      <h2 class="section-title">Earned & Achieved</h2>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-icon">☕</div>
+          <h4>Java Programming with DSA</h4>
+          <p>Coding Blocks</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🐍</div>
+          <h4>Python for Data Science & ML</h4>
+          <p>IIT Roorkee · 2024</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🏆</div>
+          <h4>Clash of Coders 3.0</h4>
+          <p>CodeChef ABES Chapter · 2024</p>
+        </div>
+      </div>
+
+      <div class="achievements-row">
+        <div class="achievement-item">
+          <span class="ach-num">250+</span>
+          <span class="ach-desc">DSA problems on LeetCode — consistent daily practice</span>
+        </div>
+        <div class="achievement-item">
+          <span class="ach-num">🏅</span>
+          <span class="ach-desc">Active participant in CodeChef & LeetCode weekly contests</span>
+        </div>
+        <div class="achievement-item">
+          <span class="ach-num">2x</span>
+          <span class="ach-desc">End-to-end CRM projects built and deployed independently</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSEWORK -->
+  <section class="section" id="coursework">
+    <div class="container">
+      <div class="section-label">05 / coursework</div>
+      <h2 class="section-title">What I've Studied</h2>
+      <div class="courses-wrap">
+        <span class="course-tag">Data Structures</span>
+        <span class="course-tag">Algorithm Analysis</span>
+        <span class="course-tag">Java Programming</span>
+        <span class="course-tag">Object-Oriented Programming</span>
+        <span class="course-tag">Software Engineering</span>
+        <span class="course-tag">Database Management</span>
+        <span class="course-tag">Computer Networks</span>
+        <span class="course-tag">Operating Systems</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-contact" id="contact">
+    <div class="container">
+      <div class="section-label">06 / contact</div>
+      <h2 class="section-title">Let's Build Together</h2>
+      <p class="contact-sub">
+        Open for SDE internships & collaborations. Let's talk code.
+      </p>
+      <div class="contact-cards">
+        <a href="mailto:prajapativivek8874@gmail.com" class="contact-card">
+          <span class="contact-card-icon">✉️</span>
+          <span>prajapativivek8874@gmail.com</span>
+        </a>
+        <a href="tel:8874294082" class="contact-card">
+          <span class="contact-card-icon">📞</span>
+          <span>+91 8874294082</span>
+        </a>
+        <a href="https://github.com" class="contact-card" target="_blank">
+          <span class="contact-card-icon">🐙</span>
+          <span>GitHub Profile</span>
+        </a>
+        <a href="https://www.linkedin.com/in/vivek-prajapati-bba6802a5" class="contact-card" target="_blank">
+          <span class="contact-card-icon">💼</span>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo"><span class="bracket">[</span>VP<span class="bracket">]</span></span>
+      <span class="footer-text">Crafted with ☕ by Vivek Prajapati · 2024</span>
+      <span class="footer-text">Ghaziabad, India</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
